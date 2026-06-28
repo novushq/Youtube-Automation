@@ -1,0 +1,36 @@
+# Secrets — never commit
+.env
+client_secrets.json
+youtube_token.json
+
+# Runtime outputs
+runs/
+stock_library.db
+library_manifest.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Node / Remotion
+remotion/node_modules/
+remotion/dist/
+remotion/.cache/
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp

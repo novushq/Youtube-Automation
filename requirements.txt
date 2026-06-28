@@ -1,0 +1,28 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+openai>=1.30.0
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+requests>=2.31.0
+rich>=13.7.0
+
+# ── Audio — TTS + duration ────────────────────────────────────────────────────
+kokoro-onnx>=0.4.0          # Primary Kokoro backend (ONNX, no torch needed)
+onnxruntime>=1.18.0         # CPU inference (swap for onnxruntime-gpu for CUDA)
+scipy>=1.13.0               # WAV I/O
+soundfile>=0.12.1           # Alt WAV writer
+numpy>=1.26.0
+pydub>=0.25.1               # Fallback duration measurement
+
+# ── Image generation + thumbnails ─────────────────────────────────────────────
+Pillow>=10.3.0              # Thumbnails + placeholder PNG
+
+# ── YouTube Data API v3 (for --upload flag) ────────────────────────────────────
+google-api-python-client>=2.130.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0
+
+# ── Anthropic SDK (optional — generate_fixture.py Haiku call) ─────────────────
+anthropic>=0.30.0
+
+# ── Optional: PyTorch Kokoro fallback ─────────────────────────────────────────
+# kokoro>=0.9.0             # Requires: pip install kokoro[ja]  (+ torch)
